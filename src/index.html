@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admission Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Admission Form</h2>
+      <form id="admissionform">
+        <label for="name">Full Name:-</label>
+        <input type="text" id="name"  placeholder="Enter Name"/>
+        <label for="fathername">Father Name</label>
+        <input type="text" id="fathername"  placeholder="Enter Father Name"/>
+        <label for="cnic">CNIC:</label>
+        <input type="number" id="cnic"  placeholder="Enter CNIC"/>
+        <div class="radio-group">
+          <label>Gender:-</label> <br> <br>
+          <label for="female"><input type="radio" id="female" value="female" name="gender"/> Female</label
+          >
+          <label for="male" ><input type="radio" id="male" value="male" name="gender"/> Male</label
+          >
+          <label for="other"><input type="radio" id="other" value="other" name="gender"/> Other</label
+          >
+        </div>
+        <label for="phonenumber"> Phone Number</label>
+        <input type="number" id="phonenumber"  placeholder="Enter Phone Number"/>
+        <label for="address">Address</label>
+        <input type="text" id="address" placeholder="Enter Address"/>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter Email"/>
+        <label for="birthdate">Date Of Birth:</label>
+        <input type="date" id="birthdate" />
+        <label for="courses">Couses:</label>
+        <select id="courses">
+          <option value="selectcourse">Select Course..</option>
+          <option value="Web And App Development">
+            Web And App Development
+          </option>
+          <option value="Python And AI">Python And Ai</option>
+          <option value="ART">ART</option>
+          <option value="Grahic Designing">Grahic Designing</option>
+          <option value="Mobile Repairing">Mobile Repairing</option>
+        </select>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
